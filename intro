@@ -1,0 +1,120 @@
+
+
+Hello, everyone.
+
+This is a walkthrough of how the new task interface
+
+is going to look like. So same as before,
+
+you are going to write a prompt
+
+and upload the screenshot of the corresponding
+
+app you have for that particular task you have.
+
+And once you do that,
+
+the biggest difference is now we are going
+
+to have the bounding box tool inside
+
+the task itself So this is how it looks.
+
+You can click here and enter full screen mode,
+
+so it is easier for you to draw the bounding box.
+
+Uh, for this example,
+
+the prompt I wrote was open
+
+the background wheel color.
+
+So here I can zoom in or zoom out to draw the bounding box.
+
+So the button I will have to,
+
+to open will be this one.
+
+So I can draw the bounding box right here.
+
+This looks okay.
+
+Uh, if you're not happy with it,
+
+you can edit it or you can start again.
+
+It's no problem. Uh, but once you are sure
+
+the bounding box
+
+follows the project guidelines,
+
+you can click here, Unlock Ground Truth.
+
+And once you do that,
+
+this new button will, uh, appear.
+
+You can Click here where it says
+
+Run Rounding. And what this is going to do
+
+is run the four models,
+
+and it's going to tell you the progress.
+
+Right now it's in the f-first model,
+
+and it's going to tell you,
+
+uh, how many of those four models fail.
+
+So here, the first model got it right.
+
+The second model is running,
+
+and it also got it right.
+
+The third one got it right And
+
+yeah, in this case,
+
+all four models got it right.
+
+So you are not going to be able
+
+to submit the task.
+
+So what you will have to do
+
+is change the prompt,
+
+create a more complex prompt for the models,
+
+and once you do that,
+
+you will be able to submit the task.
+
+So if all models pass or more than two pass,
+
+you will have to try again
+
+and create a new prompt
+
+until you get at least two models to fail.
+
+In this case, for example,
+
+all models-- four models fail,
+
+so you will be able to click here on Submit,
+
+and then you will be able to click here
+
+to finally submit the task here.
+
+So hopefully, this makes tasking easier,
+
+and thank you very much, guys.
+
